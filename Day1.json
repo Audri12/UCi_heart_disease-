@@ -1,0 +1,6 @@
+{
+  "model_accuracies": {
+    "Logistic Regression": 0.8586956521739131,
+    "SVM": 0.842391304347826
+  }
+}
